@@ -1,15 +1,8 @@
 const isLogin = (username) => {
-  if (username === "soroosh"){
+  if (username === "soroosh" || username === "sepehr"){
     return true
   }else{
     return false
   }
 };
 
-const register = (user) => {
-    return true
-}
-
-const getMe = (user) => {
-    return true
-}
